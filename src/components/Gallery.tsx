@@ -30,6 +30,8 @@ const IMAGES: Photo[] = [
     { src: '/galeria/bano-boca.jpg', width: 1372, height: 1147 },
     { src: '/galeria/uocra.jpg', width: 1086, height: 1448 },
     { src: '/galeria/barrida.jpg', width: 1122, height: 1402 },
+    { src: '/galeria/recibo-de-sueldo.jpg', width: 1207, height: 1303 },
+    { src: '/galeria/pastas-la-cefalea.jpg', width: 1312, height: 1199 },
     { src: '/galeria/video-1.mp4', width: 464, height: 688, video: true },
     { src: '/galeria/video-2.mp4', width: 688, height: 464, video: true },
     { src: '/galeria/video-3.mp4', width: 416, height: 752, video: true },
