@@ -83,6 +83,11 @@ const CATEGORY_OVERRIDES: Record<string, string> = {
   'tu-tu-tu-du-max-verstappen': 'famosos',
   'quinterooo': 'futbol', 'mbappe-dictador': 'futbol', 'el-chiqui-tapia': 'futbol',
   'hola-buen-dia-quien-me-agrego': 'oficina',
+  // Pedidos 2026-12-17
+  'notificacion-iphone': 'fx',
+  'un-nepecito': 'memes', 'tu-quieres-ser-el-6-de-mi-7': 'memes', 'me-voy-a-hacer-una-paja': 'memes',
+  'cinco-minutos-mas-tarde': 'memes', 'hablando-chino': 'memes', 'por-el-culo-no': 'memes',
+  'falta-envido-y-truco': 'oficina',
 }
 
 function categoryFor(src: string): Category {
@@ -456,6 +461,16 @@ export default function PrankButton() {
     '/social-credit-siren.mp3',
     '/rojo.mp3',
     '/el-chiqui-tapia.mp3',
+    // Pedidos 2026-12-17
+    '/un-nepecito.mp3',
+    '/tu-quieres-ser-el-6-de-mi-7.mp3',
+    '/estaba-paralizado-con-mucho-miedo.mp3',
+    '/falta-envido-y-truco.mp3',
+    '/me-voy-a-hacer-una-paja.mp3',
+    '/notificacion-iphone.mp3',
+    '/cinco-minutos-mas-tarde.mp3',
+    '/hablando-chino.mp3',
+    '/por-el-culo-no.mp3',
   ]
   const allSounds = useMemo(() => [...recorded.map((r) => r.src), ...sounds], [recorded]) // eslint-disable-line react-hooks/exhaustive-deps
 
