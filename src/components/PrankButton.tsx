@@ -90,7 +90,7 @@ const CATEGORY_OVERRIDES: Record<string, string> = {
   'falta-envido-y-truco': 'oficina',
   // Fragmentos de un TikTok, 2026-12-23
   'tiktok-fragmento-1': 'memes', 'tiktok-fragmento-2': 'memes', 'tiktok-fragmento-3': 'memes', 'tiktok-fragmento-4': 'memes',
-  'numa-numa': 'memes',
+  'numa-numa': 'memes', 'soy-una-pajera': 'memes',
   // Tanda 2026-12-23: El Chavo
   'golpe-chavo': 'famosos', 'nonnnoooo': 'famosos', 'chavo-del-8': 'famosos',
   'ayudame-chavo': 'famosos', 'guapo-poderoso-don-ramon-completo': 'famosos', 'coro-triste-chavo-del-ocho-uuu': 'famosos',
@@ -505,6 +505,7 @@ export default function PrankButton() {
     '/tiktok-fragmento-3.mp3',
     '/tiktok-fragmento-4.mp3',
     '/numa-numa.mp3',
+    '/soy-una-pajera.mp3',
     // Tanda 2026-12-23: búsqueda "chavo" en MyInstants
     '/golpe-chavo.mp3',
     '/nonnnoooo.mp3',
