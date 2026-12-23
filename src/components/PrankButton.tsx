@@ -88,6 +88,8 @@ const CATEGORY_OVERRIDES: Record<string, string> = {
   'un-nepecito': 'memes', 'tu-quieres-ser-el-6-de-mi-7': 'memes', 'me-voy-a-hacer-una-paja': 'memes',
   'cinco-minutos-mas-tarde': 'memes', 'hablando-chino': 'memes', 'por-el-culo-no': 'memes',
   'falta-envido-y-truco': 'oficina',
+  // Fragmentos de un TikTok, 2026-12-23
+  'tiktok-fragmento-1': 'memes', 'tiktok-fragmento-2': 'memes', 'tiktok-fragmento-3': 'memes', 'tiktok-fragmento-4': 'memes',
 }
 
 function categoryFor(src: string): Category {
@@ -471,6 +473,11 @@ export default function PrankButton() {
     '/cinco-minutos-mas-tarde.mp3',
     '/hablando-chino.mp3',
     '/por-el-culo-no.mp3',
+    // Fragmentos de un TikTok, 2026-12-23 (nombres provisorios)
+    '/tiktok-fragmento-1.mp3',
+    '/tiktok-fragmento-2.mp3',
+    '/tiktok-fragmento-3.mp3',
+    '/tiktok-fragmento-4.mp3',
   ]
   const allSounds = useMemo(() => [...recorded.map((r) => r.src), ...sounds], [recorded]) // eslint-disable-line react-hooks/exhaustive-deps
 
